@@ -2,7 +2,21 @@
 Statistics of acceptance rate for the top conferences: Oakland S&P, ACM CCS, USENIX Security, NDSS.
 
 
-<img width="1253" height="480" alt="Acceptance" src="https://github.com/user-attachments/assets/16a09cee-3c2d-4878-8cf7-f2bd6cfb1e49" />
+![Acceptance rates for Oakland S&P, ACM CCS, USENIX Security, and NDSS from 2013 through 2026](assets/acceptance-rate.png)
+
+<details>
+<summary>Reproduce or update this chart</summary>
+
+The chart uses the acceptance-rate percentages reported in the tables below, including 2026. It preserves the published percentages rather than recalculating them from paper counts. After updating the tables, run:
+
+```bash
+pip install -r requirements-plot.txt
+python scripts/plot_acceptance.py
+```
+
+Both PNG and [SVG](assets/acceptance-rate.svg) versions are generated in `assets/`.
+
+</details>
 
 
 
